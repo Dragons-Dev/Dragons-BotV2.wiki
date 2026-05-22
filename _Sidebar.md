@@ -8,6 +8,7 @@
 * [Database Schema](Database-Schema)
 * [Shared Utilities](Utilities)
 * [Command Groups](Command-Groups)
+* [Developer FAQ](Developer-FAQ)
 
 ---
 
