@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Dragons-BotV2 Developer Documentation</b><br>
-  <sub>Maintained by <b>Dragons-Dev</b> • Developed by <b>dtheicydragon</b> on Discord</sub>
+  <sub>Developed and Maintained by <b>Dragons-Dev</b></sub>
 </p>
 
 <p align="center">
@@ -13,5 +13,5 @@
 </p>
 
 <p align="center">
-  <sub><i>Documentation synced for bot core version <b>2.x</b>. Last updated: May 2026.</i></sub>
+  <sub><i>Documentation synced for bot core version <b>2.1</b>. Last updated: May 2026.</i></sub>
 </p>
