@@ -10,6 +10,7 @@ Essential components detailing the bot's persistent storage layers and shared pr
 * **[Database Schema](Database-Schema)** — Detailed overview of the SQLAlchemy ORM mapping, persistent SQLite database structures, and Short-Term Storage (STS) caches.
 * **[Shared Utilities](Utilities)** — Shared formatting helpers, authorization decorators, and custom Pycord view components.
 * **[Developer FAQ & Reference](Developer-FAQ)** — Custom event dispatch loops (`on_start_done`, `on_webhook_entry`), client properties, caches, and general programming tips.
+* **[Creating Extensions Guide](Developer-Extensions-Guide)** — Developer instructions detailing Cog boilerplate, command registration, guild settings API, and custom DesignerView Layouts.
 
 ---
 

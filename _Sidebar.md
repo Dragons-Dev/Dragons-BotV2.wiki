@@ -9,6 +9,7 @@
 * [Shared Utilities](Utilities)
 * [Command Groups](Command-Groups)
 * [Developer FAQ](Developer-FAQ)
+* [Extension Guide](Developer-Extensions-Guide)
 
 ---
 
