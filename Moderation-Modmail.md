@@ -15,7 +15,7 @@ This cog implements a Modmail ticketing system that bridges direct messages (DMs
 
 ```mermaid
 graph TD
-    subgraph DM to Bot (User -> Guild)
+    subgraph DM_to_Bot [DM to Bot]
         A[User sends DM] --> B{Has active session in DB?}
         B -- No --> C[Reply: Run /modmail create]
         B -- Yes --> D[Check attachment size < 10MB]
@@ -29,14 +29,14 @@ graph TD
         K --> J
     end
     
-    subgraph Thread Message (Guild -> User)
+    subgraph Thread_Message [Thread Message]
         L[Staff posts in Modmail Thread] --> M{Is Thread Name 'Thread for ...'?}
         M -- No --> N[Ignore]
         M -- Yes --> O{Is thread inside ModmailChannel?}
         O -- No --> N
         O -- Yes --> P{Is Thread Anonymous?}
-        P -- Yes --> Q[Scrape thread history for UUID footer -> Resolve User ID]
-        P -- No --> R[Scrape thread history for Member ID footer -> Resolve User ID]
+        P -- Yes --> Q[Scrape thread history for UUID footer]
+        P -- No --> R[Scrape thread history for Member ID footer]
         Q --> S[Send Staff Embed to User DM]
         R --> S
     end
